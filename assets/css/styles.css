@@ -1,0 +1,211 @@
+:root{--bg:#ffffff;--text:#0a0a0a;--muted:#6b7280;--brand:#2563eb;--accent:#16a34a;--card:#ffffff;--border:#e5e7eb}
+*{box-sizing:border-box}html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:var(--bg)}
+.container{max-width:1120px;margin:0 auto;padding:0 16px}
+.top-disclosure{background:#ffffff;border-bottom:1px solid var(--border)}
+.top-disclosure p{margin:0;padding:10px 0;text-align:center;color:var(--muted);font-size:13px}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:50}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;cursor:pointer}
+.brand-logo{height:36px;width:auto}
+.brand-logo-text{font-weight:700;font-size:20px;color:#111827;letter-spacing:-0.01em}
+.m-0{margin:0}
+.nav{display:flex;gap:20px;align-items:center}
+.nav a{text-decoration:none;color:#374151;font-weight:400;display:block;padding:8px 0}
+.nav a:hover{color:#3b82f6}
+.nav-item{position:relative}
+.nav-item .nav-link{display:block;padding:8px 0}
+.dropdown{position:absolute;top:100%;left:-6px;background:#ffffff;border:1px solid #e5e7eb;box-shadow:0 4px 12px rgba(0,0,0,0.08);border-radius:4px;min-width:220px;padding:6px 0;display:none;z-index:60}
+.dropdown a{display:block;padding:8px 16px;color:#374151;text-decoration:none;white-space:nowrap;font-weight:400}
+.dropdown a:hover{background:#f5f7ff;color:#0a2a6a}
+.has-dropdown:hover .dropdown{display:block}
+.has-dropdown:hover .nav-link{color:#3b82f6}
+.nav-toggle{display:none;background:none;border:0;font-size:22px}
+.hero{background:url('/healthApp/assets/images/New-desktop-header-image-1.avif') center/cover no-repeat}
+.hero .disclosure{display:none}
+.hero .box{padding:48px 32px;background:transparent}
+.hero-content{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.hero-copy{max-width:540px}
+.hero h1{font-size:40px;line-height:1.1;margin:0 0 10px 0;padding-top:10px;font-weight:500;color:#1f2937}
+.hero .subtitle{font-size:16px;color:#374151;max-width:860px;font-weight:400}
+.hero .hero-copy p,.hero .hero-copy strong,.hero .hero-copy span{font-weight:400;color:#374151}
+.hero-visual{display:none}
+.updated{display:flex;align-items:center;gap:8px;color:#6b7280;font-size:14px}
+.updated .dot{width:10px;height:10px;border-radius:50%;background:#111}
+.badges{display:flex;flex-wrap:wrap;gap:24px;margin:8px 0 8px}
+.badge{padding:0;border:0;background:transparent;color:#111}
+.badge:before{content:""}
+.rankings .card{position:relative;display:grid;grid-template-columns:100px 1fr auto;gap:18px;align-items:center;border:1px solid var(--border);border-left:0;border-radius:0;background:var(--card);padding:24px;margin:16px 0;box-shadow:0 1px 0 rgba(0,0,0,0.04)}
+.clickable-card{cursor:pointer}
+.clickable-card:hover{box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+.rank{position:absolute;left:12px;top:18px;width:28px;height:28px;border-radius:50%;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-weight:700}
+.card-media .logo-placeholder{width:120px;height:80px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:36px}
+.logo-image{max-width:160px;width:100%;height:auto;margin:0 auto;display:block}
+.logo-image.logo-narrow{max-width:100px}
+.card-body h3{margin:0 0 10px 0}
+.cta-inline{display:inline-block;border:2px dashed #b9d0ff;color:#0a2a6a;padding:10px 14px;font-weight:600;background:#f5f8ff;margin:6px 0 10px}
+.bullets{padding-left:18px;margin:0}
+.bullets li{margin:6px 0;list-style:none;position:relative;cursor:pointer}
+.bullets li:before{content:"✓";color:#6b7280;font-weight:normal;position:absolute;left:-18px}
+.bullets li:hover{color:#3b82f6}
+.card-aside{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.score{display:flex;flex-direction:column;align-items:flex-end}
+.score-value{font-size:34px;font-weight:800;color:#0a0a0a}
+.stars{color:#16a34a}
+.our-score{color:#6b7280;font-size:12px}
+.btn{display:inline-block;background:#1363ff;color:#fff;text-decoration:none;padding:12px 18px;font-weight:700}
+.link{color:#6b7280;font-size:14px;text-decoration:none}
+.flag{position:absolute;left:0;top:-10px;background:#c8f000;color:#334155;font-weight:700;font-size:12px;padding:6px 10px}
+.omp-strip.inside{position:absolute;left:0;right:0;top:-26px;height:26px;background:#c8f000;color:#ffffff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.info-section{padding:24px 0}
+.info-grid{display:grid;grid-template-columns:1fr 360px;gap:24px;border-top:1px solid var(--border);margin-top:8px}
+.info-main h2{font-size:28px;margin:0 0 12px}
+.info-main p{color:#374151;line-height:1.7}
+.reads-card{background:#f6f7fb;border:1px solid var(--border);padding:16px}
+.reads-card h3{margin:0 0 10px}
+.reads-link{display:block;font-weight:700;color:#0a2a6a;text-decoration:none;margin-bottom:6px}
+.reads-desc{color:#6b7280;font-size:14px;margin-bottom:10px}
+.reads-item{margin-bottom:14px}
+.reads-img{width:100%;height:160px;object-fit:cover;display:block}
+.reads-more{display:inline-block;color:#0a2a6a;font-weight:600;margin-top:6px}
+.reads-thumb{display:none}
+.site-footer{margin-top:40px;background:#0f1740;color:#e8edff}
+.footer-inner{padding:64px 0 52px;display:flex;flex-direction:column;gap:32px}
+.footer-brand{display:flex;align-items:center;justify-content:flex-start}
+.footer-logo{height:34px;width:auto}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;column-gap:36px;row-gap:12px;margin-top:6px}
+.footer-links a{text-decoration:none;color:#c9d2ff;font-weight:500}
+.footer-links a:hover{color:#ffffff}
+.footer-copy{color:#c9d2ff;text-align:center;margin-top:4px}
+.promo{display:flex;align-items:center;justify-content:space-between;gap:16px;border:1px solid var(--border);background:#f3f6ff;padding:18px;margin:18px 0}
+.promo-left{display:flex;align-items:center;gap:16px}
+.promo-logo{width:74px;height:74px;border-radius:8px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:46px}
+.promo-text{font-weight:700;color:#111}
+@media (max-width:900px){.rankings .card{grid-template-columns:64px 1fr}.card-aside{align-items:flex-start}.info-grid{grid-template-columns:1fr}.brand .footer-mark{width:32px;height:32px}.brand .footer-mark:after{inset:5px}.brand .footer-top,.brand .footer-bottom{font-size:14px}}
+
+.review-page{background:#ffffff}
+.review-hero{background:linear-gradient(90deg,#d2e2ff 0%,#edf4ff 100%);padding:48px 0 64px}
+.review-hero-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.review-hero-text h1{margin:0;font-size:42px;font-weight:500;color:#1f2937}
+.review-hero-text p,.review-hero-text li,.review-hero-text span{font-weight:400;color:#374151}
+.review-hero-visual{width:320px;height:220px;border-radius:18px;background:url('/healthApp/assets/images/New-desktop-header-image-1.avif') center/cover no-repeat;box-shadow:0 18px 40px rgba(15,23,66,0.16)}
+.review-hero-visual.medvi-visual,.review-hero-visual.hers-visual,.review-hero-visual.ready-meds-visual,.review-hero-visual.ro-visual,.review-hero-visual.hims-visual{background-image:url('/healthApp/assets/images/New-desktop-header-image-1.avif')}
+.review-content{padding:56px 0 64px}
+.review-layout{display:grid;grid-template-columns:220px 1fr 280px;gap:32px}
+.review-sidebar{background:#ffffff;border-radius:16px;padding:24px;border:1px solid var(--border);box-shadow:0 20px 34px rgba(15,23,66,0.08);position:sticky;top:120px;height:fit-content}
+.sidebar-title{margin:0 0 16px;font-size:18px;font-weight:500;color:#1f2937}
+.sidebar-links{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.sidebar-links li a{display:block;padding:10px 14px;border-radius:10px;color:#1f2937;text-decoration:none;font-weight:400}
+.sidebar-links li a:hover{background:#e8f0ff;color:#0a1a3a}
+.review-main{display:flex;flex-direction:column;gap:40px}
+.review-intro,.review-section{background:#ffffff;border:1px solid var(--border);border-radius:20px;padding:32px;box-shadow:0 20px 40px rgba(15,23,66,0.08)}
+.review-brand-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+.brand-column{display:flex;flex-direction:column;gap:12px}
+.review-brand-logo{width:160px;height:auto}
+.review-offer{margin:0;font-size:16px;color:#1f2937;font-weight:400}
+.rating-column{display:flex;align-items:center;gap:18px}
+.rating-icon{font-size:32px;color:#4b5563}
+.review-cta{display:inline-block;padding:14px 28px;background:#1363ff;color:#ffffff;font-weight:600;border-radius:999px;text-decoration:none;transition:background 0.2s ease}
+.review-cta:hover{background:#0f4edc}
+.author-card{display:grid;grid-template-columns:100px auto;gap:24px;align-items:center;padding:28px 0;border-bottom:1px solid var(--border)}
+.author-avatar{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#93c5fd,#bfdbfe)}
+.author-meta{display:flex;flex-direction:column;gap:4px}
+.author-name{margin:0;font-size:18px;font-weight:500;color:#1f2937}
+.author-role{margin:0;color:#64748b;font-size:14px;font-weight:400}
+.pros-cons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.pros-cons h3{margin:0 0 12px;font-size:16px;font-weight:500;color:#1f2937}
+.pros-cons ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:10px;color:#4b5563;list-style:disc}
+.pros-cons ul li{font-weight:400}
+.cons{border-left:1px solid #e5e7eb;padding-left:24px}
+.review-paragraph{margin:16px 0;color:#4b5563;line-height:1.7;font-weight:400}
+.review-section h2{margin-top:0;font-size:26px;color:#1f2937;font-weight:500}
+.process-list{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:12px;color:#4b5563;font-weight:400}
+.review-inline-link{color:#2563eb;font-weight:500;text-decoration:none}
+.review-inline-link:hover{text-decoration:underline}
+.review-right-column{display:flex;flex-direction:column;gap:24px}
+.sidebar-card{background:#ffffff;border:1px solid var(--border);border-radius:20px;padding:24px;box-shadow:0 14px 28px rgba(15,23,66,0.08)}
+.promo-card{display:flex;flex-direction:column;gap:12px;text-align:center}
+.promo-brand{margin:0;font-size:20px;font-weight:700;color:#0f172a}
+.promo-message{margin:0;color:#475569;font-size:15px}
+.promo-cta{display:inline-block;margin-top:8px;padding:12px 0;border-radius:999px;background:#1363ff;color:#fff;font-weight:600;text-decoration:none}
+.promo-cta:hover{background:#0f4edc}
+.compare-card{display:flex;flex-direction:column;gap:6px}
+.compare-title{margin:0;font-weight:600;color:#0f172a}
+.compare-link{color:#2563eb;text-decoration:none;font-weight:500}
+.compare-link:hover{text-decoration:underline}
+.compare-all{margin-top:10px;display:inline-block;font-weight:600;color:#0f172a;text-decoration:none}
+.compare-all:hover{text-decoration:underline}
+.must-reads{display:flex;flex-direction:column;gap:16px}
+.must-read-item{display:flex;align-items:center;gap:14px}
+.must-read-item img{width:64px;height:64px;border-radius:14px;object-fit:cover}
+.must-read-item a{color:#0f172a;font-weight:600;text-decoration:none}
+.must-read-item a:hover{color:#2563eb}
+
+@media (max-width:1100px){.review-layout{grid-template-columns:220px 1fr}}@media (max-width:980px){.review-layout{grid-template-columns:1fr;gap:24px}.review-sidebar{position:static;display:flex;flex-direction:column}.review-right-column{order:3}.review-main{order:2}}
+@media (max-width:640px){.review-hero-inner{flex-direction:column;text-align:center}.review-hero-visual{width:100%;max-width:360px;height:200px}.review-brand-card{flex-direction:column;align-items:flex-start}.rating-column{align-self:stretch;justify-content:space-between;width:100%}.author-card{grid-template-columns:1fr;justify-items:center;text-align:center}.pros-cons{grid-template-columns:1fr}.review-intro,.review-section{padding:24px}.sidebar-links li a{padding:8px 12px}}
+.review-hero-visual.medvi-visual,.review-hero-visual.hers-visual,.review-hero-visual.ready-meds-visual,.review-hero-visual.ro-visual,.review-hero-visual.hims-visual{background-image:url('https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=900&q=80')}
+
+.page-hero{background:linear-gradient(90deg,#d2e2ff 0%,#edf4ff 100%);padding:48px 0 60px}
+.page-hero-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.page-hero-text{max-width:560px}
+.page-hero-text h1{margin:0 0 12px;font-size:40px;font-weight:500;color:#1f2937}
+.page-hero-text p{margin:0;color:#4b5563;font-size:16px;line-height:1.6}
+.page-hero-visual{width:320px;height:220px;border-radius:18px;background:url('https://images.unsplash.com/photo-1584467735882-4f58c65fb882?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;box-shadow:0 18px 40px rgba(15,23,66,0.18)}
+.page-breadcrumb{background:#ffffff;padding:16px 0;border-bottom:1px solid var(--border)}
+.page-breadcrumb .breadcrumb{margin:0}
+.page-breadcrumb .breadcrumb span[aria-hidden="true"]{color:#9ca3af}
+
+.contact-page{background:#f8fbff}
+.contact-options{padding:48px 0 64px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.contact-card{background:#ffffff;border-radius:18px;box-shadow:0 18px 38px rgba(15,23,66,0.08);padding:32px;display:flex;flex-direction:column;gap:18px;text-align:left;transition:transform 0.25s ease,box-shadow 0.25s ease;border:1px solid #e5e7eb}
+.contact-card:hover{transform:translateY(-6px);box-shadow:0 24px 40px rgba(15,23,66,0.12)}
+.contact-card h2{margin:0;font-size:22px;font-weight:600;color:#111827}
+.contact-card p{margin:0;color:#475569;line-height:1.6;font-size:15px}
+.contact-card-cta{display:inline-flex;align-items:center;justify-content:center;padding:12px 0;border-radius:999px;background:#1363ff;color:#ffffff;font-weight:600;text-decoration:none;margin-top:auto}
+.contact-card-cta:hover{background:#0f4edc}
+.contact-card-icon{width:72px;height:72px;border-radius:18px;background:#f1f5ff;display:flex;align-items:center;justify-content:center}
+.contact-card-icon svg{width:44px;height:44px;stroke:#0f172a}
+
+.policy-page{background:#ffffff}
+.policy-content{padding:56px 0 80px}
+.policy-article{background:#ffffff;border-radius:20px;padding:40px;border:1px solid var(--border);box-shadow:0 20px 40px rgba(15,23,66,0.08);display:flex;flex-direction:column;gap:24px}
+.policy-article h2{margin:0;font-size:24px;font-weight:600;color:#111827}
+.policy-article p{margin:0;color:#475569;line-height:1.7;font-size:15px}
+.policy-article ul{margin:0;padding-left:20px;color:#475569;line-height:1.7;font-size:15px}
+.policy-article ul li{margin-bottom:8px}
+
+@media (max-width:900px){.page-hero-inner{flex-direction:column;text-align:center}.page-hero-visual{width:100%;max-width:360px;height:200px}.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-card{text-align:left}.contact-card-cta{width:100%}}
+.terms-page .policy-article h2,.advertiser-page .policy-article h2{font-size:22px;font-weight:600;color:#111827;text-transform:unset}
+.terms-page .policy-article p,.advertiser-page .policy-article p{color:#475569;font-size:15px;line-height:1.7}
+.terms-page .policy-article ol{margin:0;padding-left:20px;color:#475569;line-height:1.7}
+.terms-page .policy-article ol li{margin-bottom:10px}
+
+.terms-hero .page-hero-visual{background:url('https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=900&q=80') center/cover no-repeat}
+.advertiser-hero .page-hero-visual{background:url('https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=900&q=80') center/cover no-repeat}
+
+@media (max-width:640px){.contact-grid{grid-template-columns:1fr}.policy-article{padding:28px}.page-hero-text h1{font-size:34px}}
+
+.knowledge-page{background:#ffffff}
+.knowledge-hero{background:url('https://10bestweightlossmeds.com/_next/image/?url=%2Fwp-content%2Fuploads%2F2024%2F11%2FNew-desktop-header-image-1.jpg&w=3840&q=100') center/cover no-repeat;padding:48px 0 64px}
+.knowledge-hero-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.knowledge-hero-text h1{margin:0;font-size:42px;font-weight:500;color:#1f2937}
+.breadcrumb{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:15px;color:#334155}
+.breadcrumb a{color:#2563eb;text-decoration:none;font-weight:500}
+.breadcrumb span[aria-hidden="true"]{color:#64748b}
+.knowledge-hero-visual{width:320px;height:220px;border-radius:18px;background:url('https://10bestweightlossmeds.com/_next/image/?url=%2Fwp-content%2Fuploads%2F2024%2F11%2FNew-desktop-header-image-1.jpg&w=3840&q=100') center/cover no-repeat;box-shadow:0 18px 40px rgba(15,23,66,0.16)}
+.knowledge-grid{padding:56px 0 40px}
+.knowledge-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.knowledge-card{background:#ffffff;border-radius:18px;box-shadow:0 16px 30px rgba(15,23,66,0.08);overflow:hidden;display:flex;flex-direction:column;transition:transform 0.3s ease,box-shadow 0.3s ease}
+.knowledge-card:hover{transform:translateY(-6px);box-shadow:0 22px 38px rgba(15,23,66,0.12)}
+.knowledge-card-media img{width:100%;height:200px;object-fit:cover}
+.knowledge-card-body{padding:24px 24px 28px;display:flex;flex-direction:column;gap:16px}
+.knowledge-card-meta{display:flex;align-items:center;gap:8px;color:#64748b;font-size:14px}
+.knowledge-card h2{margin:0;font-size:20px;font-weight:700;color:#0f172a}
+.knowledge-card p{margin:0;color:#475569;line-height:1.6;font-size:15px}
+.knowledge-card-link{margin-top:auto;font-weight:600;color:#111827;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.knowledge-card-link:after{content:"→";font-size:16px;transition:transform 0.2s ease}
+.knowledge-card-link:hover{color:#2563eb}
+.knowledge-card-link:hover:after{transform:translateX(4px)}
+
+@media (max-width:900px){.rankings .card{grid-template-columns:64px 1fr}.card-aside{align-items:flex-start}.info-grid{grid-template-columns:1fr}.knowledge-cards{grid-template-columns:repeat(2,1fr)}.knowledge-hero-inner{flex-direction:column;text-align:center}.knowledge-hero-visual{width:100%;max-width:360px;height:200px}}
+@media (max-width:640px){.nav{display:none}.nav.open{display:flex;flex-direction:column;gap:12px;position:absolute;top:64px;right:16px;background:#fff;border:1px solid var(--border);padding:12px}.nav.open a{line-height:unset;padding:8px 0}.nav-toggle{display:block}.hero h1{font-size:32px}.card-media{display:none}.knowledge-cards{grid-template-columns:1fr}.knowledge-card-body{padding:20px}.knowledge-card-media img{height:180px}.knowledge-hero-text h1{font-size:34px}}
